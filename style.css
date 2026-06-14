@@ -1,0 +1,9 @@
+:root{--bg:#ffffff;--text:#111827}
+body{background:var(--bg);color:var(--text);}
+.dark{--bg:#0b1220;--text:#e6eef8}
+nav a{cursor:pointer}
+#profilePhoto{object-fit:cover}
+.card-hover{transition:transform .18s ease,box-shadow .18s}
+.card-hover:hover{transform:translateY(-6px);box-shadow:0 10px 20px rgba(2,6,23,0.2)}
+
+@media (max-width:768px){#profilePhoto{width:120px;height:120px}}
